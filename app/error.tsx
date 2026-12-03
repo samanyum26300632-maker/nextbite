@@ -1,0 +1,18 @@
+"use client";
+
+export default function Error({
+  reset,
+}: {
+  error: Error & { digest?: string };
+  reset: () => void;
+}) {
+  return (
+    <main className="status-page">
+      <h1>Something went wrong</h1>
+      <p>We couldn't load this page. Please try again.</p>
+      <button className="status-button" onClick={() => reset()}>
+        Try again
+      </button>
+    </main>
+  );
+}

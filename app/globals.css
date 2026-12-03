@@ -133,6 +133,31 @@ a { color: inherit; }
   text-align: center;
 }
 
+/* STATUS PAGES */
+.status-page {
+  max-width: 680px;
+  min-height: 45vh;
+  margin: 0 auto;
+  padding: 72px 22px;
+  text-align: center;
+}
+.status-page h1 { margin: 0 0 8px; }
+.status-page p { color: var(--ink2); }
+.status-link, .status-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--brand);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.status-link:hover, .status-button:hover { background: var(--brand2); }
+
 /* DETAIL */
 .back { color: var(--ink2); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
 .back:hover { color: var(--brand); }
