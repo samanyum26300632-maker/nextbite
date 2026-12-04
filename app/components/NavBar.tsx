@@ -10,7 +10,7 @@ export default function NavBar() {
       <nav className="nav-links">
         <Link href="/">Recipes</Link>
         <a
-          href="https://github.com/kalviumcommunity/nextbites"
+          href="https://github.com/samanyum26300632-maker/nextbite"
           target="_blank"
           rel="noreferrer"
         >
