@@ -1,10 +1,10 @@
 /** @type {import('next').NextConfig} */
 const isProd = process.env.NODE_ENV === "production";
 
-// Static export so the app can be hosted on GitHub Pages at /nextbites.
+// Static export so the app can be hosted on GitHub Pages at /nextbite.
 const nextConfig = {
   output: "export",
-  basePath: isProd ? "/nextbites" : "",
+  basePath: isProd ? "/nextbite" : "",
   images: { unoptimized: true },
   trailingSlash: true,
 };
